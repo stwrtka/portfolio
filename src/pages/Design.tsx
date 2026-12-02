@@ -7,6 +7,8 @@ import BxBParry from '../assets/game-art/Parry.gif'
 import BxBPlayerHit from '../assets/game-art/Player Hit.gif'
 import UGGTitleScreen from '../assets/game-art/Title Screen Background.jpg'
 import UGGcreen from '../assets/game-art/Untitled Ghost Game.jpg'
+import CPTLayout from '../assets/graphic-design/cpt-layout.jpg'
+import GreetingCard from '../assets/graphic-design/greeting-card-layout.jpg'
 
 import '../index.css'
 
@@ -20,12 +22,14 @@ function Design () {
             <img src= {StrawberryCake}/>
             <img src= {MangoCake}/>
             <img src= {MelonSoda}/>
-            <img src= {BxBEnemyHitOne}/>
-            <img src= {BxBEnemyHitTwo}/>
-            <img src= {BxBPlayerHit}/>
-            <img src= {BxBParry}/>
+            <img src= {CPTLayout}/>
+            <img src= {GreetingCard}/>
             <img src= {UGGTitleScreen}/>
             <img src= {UGGcreen}/>
+            <img src= {BxBParry}/>
+            <img src= {BxBPlayerHit}/>
+            <img src= {BxBEnemyHitOne}/>
+            <img src= {BxBEnemyHitTwo}/>
         </div>
 
         <a href='/' className='cursor-custom-pointer font-bold text-pink pt-5'>home</a>
