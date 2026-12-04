@@ -19,7 +19,7 @@ function Home () {
         <a href='/blog' className='cursor-custom-pointer font-bold text-pink'>blog</a>
         <a href='/design' className='cursor-custom-pointer font-bold text-green'>design</a>
         <a href='/projects' className=' cursor-custom-pointer font-bold text-yellow'>projects</a>
-        <a href='https://149hst.itch.io/' className=' cursor-custom-pointer font-bold text-blue'>sidequest</a>
+        <a href='https://ghzto.itch.io/' className=' cursor-custom-pointer font-bold text-blue'>sidequest</a>
       </div>
       </div>
 
